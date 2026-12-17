@@ -49,6 +49,7 @@
 | [PHP2SHELL](https://github.com/pepperhot/PHP2SHELL) | Bulletin de sécurité + outil d'audit read-only sur deux CVE PHP critiques (RCE pré-auth, CVSS 9,2) |
 | [deutch-local](https://github.com/pepperhot/deutch-local) | Jeu de cartes multijoueur en réseau local (client/serveur Python) |
 | [BrasRobot](https://github.com/pepperhot/BrasRobot) | Lab IoT/OT — bras robot ESP32 : interface web 3D, MQTT, Modbus TCP/RTU <br/> |
+| [PassReset-BootKey](https://github.com/pepperhot/PassReset-BootKey) | Clé USB bootable (WinPE) de réinitialisation des mots de passe Windows — reverse de Lazesoft, moteur SAM natif **C++** + GUI Win32 « hacker » |
 ---
 
 <p align="center"><sub>Tout mon travail offensif vise exclusivement des cibles autorisées : bug bounty, CTF, labs.</sub></p>
